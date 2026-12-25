@@ -1,0 +1,3 @@
+Q.Software engineering is a layered technology
+answer : 1 . define 
+         2 . [A quality focus , Process , Methods , Tools] -> describe ----> page 10 , 11 (slide 1 ) 
